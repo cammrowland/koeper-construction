@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Koeper Construction &amp; Remodeling — Cedarburg, WI</title>
+  <meta name="description" content="Family-run general contractor and whole-home remodeler in Cedarburg, Mequon, Port Washington, and South Eastern Wisconsin. Over twenty years of craftsmanship.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Password gate overlay -->
+  <div id="gate" class="gate" aria-hidden="true">
+    <div class="gate__card" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+      <div class="gate__wordmark" id="gateTitle">KOEPER CONSTRUCTION &amp; REMODELING</div>
+      <p class="gate__copy">Speculative redesign — enter password to view.</p>
+      <form id="gateForm" class="gate__form" autocomplete="off" novalidate>
+        <label for="gatePassword" class="visually-hidden">Password</label>
+        <input id="gatePassword" name="password" type="password" placeholder="Password" autocomplete="off" spellcheck="false" required>
+        <button type="submit" class="btn btn--accent">Enter</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sticky header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Koeper Construction and Remodeling — home">
+        <span class="brand__text">KOEPER CONSTRUCTION &amp; REMODELING</span>
+        <img src="images/logo.png" alt="Koeper Construction &amp; Remodeling" class="brand__logo" id="brandLogo" onerror="this.style.display='none'">
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#services" class="primary-nav__link">What we do</a>
+        <a href="#about" class="primary-nav__link">About</a>
+        <a href="#cta" class="primary-nav__link">Estimate</a>
+      </nav>
+      <a href="tel:4145070985" class="header-phone" aria-label="Call Koeper Construction at 414-507-0985">
+        <svg class="header-phone__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        <span class="header-phone__num">414-507-0985</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary-nav-mobile" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="primary-nav-mobile" hidden>
+      <a href="#services" class="mobile-nav__link">What we do</a>
+      <a href="#about" class="mobile-nav__link">About</a>
+      <a href="#cta" class="mobile-nav__link">Estimate</a>
+      <a href="tel:4145070985" class="mobile-nav__phone">Call 414-507-0985</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow">FAMILY-RUN GENERAL CONTRACTOR · CEDARBURG, WI</span>
+          <h1 class="hero__headline">Home remodeling, built the way we'd build our own.</h1>
+          <p class="hero__subhead reveal">Kitchens, bathrooms, basements, additions, and whole-home remodels across Cedarburg, Mequon, Port Washington, and South Eastern Wisconsin. Over twenty years of craftsmanship — and a designer in the family.</p>
+
+          <a href="tel:4145070985" class="hero__phone" aria-label="Call 414-507-0985 for a free estimate">
+            <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            <span>414-507-0985</span>
+          </a>
+
+          <div class="hero__ctas">
+            <a href="tel:4145070985" class="btn btn--primary">Call for a free estimate</a>
+            <a href="#about" class="btn btn--ghost">See how we work →</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="hero__image-wrap">
+            <img src="images/hero.jpg" alt="Custom kitchen built by Koeper Construction in Cedarburg, Wisconsin" loading="eager" width="720" height="540">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust signal bar -->
+    <section class="trust-bar" aria-label="Trust signals">
+      <div class="container trust-bar__grid">
+        <div class="trust-bar__item reveal" data-stagger="0">
+          <svg class="trust-bar__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <div class="trust-bar__text">
+            <span class="trust-bar__title">20+ Years</span>
+            <span class="trust-bar__desc">Experience</span>
+          </div>
+        </div>
+        <div class="trust-bar__item reveal" data-stagger="1">
+          <svg class="trust-bar__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22h20"/><path d="M6 18V10l6-5 6 5v8"/><path d="M10 18v-6h4v6"/></svg>
+          <div class="trust-bar__text">
+            <span class="trust-bar__title">GC + Designer</span>
+            <span class="trust-bar__desc">In One</span>
+          </div>
+        </div>
+        <div class="trust-bar__item reveal" data-stagger="2">
+          <svg class="trust-bar__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <div class="trust-bar__text">
+            <span class="trust-bar__title">Family-Owned</span>
+            <span class="trust-bar__desc">Since 2013</span>
+          </div>
+        </div>
+        <div class="trust-bar__item reveal" data-stagger="3">
+          <svg class="trust-bar__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div class="trust-bar__text">
+            <span class="trust-bar__title">Cedarburg</span>
+            <span class="trust-bar__desc">Mequon · Port Washington</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">WHAT WE DO</span>
+          <h2 class="section-head__title">Whole-home remodeling, plus the work that gets you there.</h2>
+        </header>
+
+        <div class="service-grid">
+          <article class="service-card service-card--featured reveal" data-stagger="0">
+            <div class="service-card__media">
+              <img src="images/service-kitchen-bath.jpg" alt="Bright kitchen and bathroom remodel by Koeper Construction" loading="lazy" width="780" height="780">
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">01</span>
+              <h3 class="service-card__title">Kitchen &amp; Bathroom Remodeling</h3>
+              <p>The work most of our neighbors call us for first. We start with a 3-D layout so you can see your kitchen or bath before we lift a hammer.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-stagger="1">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-7h6v7"/><path d="M9 11h.01M15 11h.01"/></svg>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">02</span>
+              <h3 class="service-card__title">Home Renovations</h3>
+              <p>Minor updates or a full transformation — we work with your budget and your space, and we don't leave loose ends.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-stagger="2">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h6V3h12v18H3z"/><path d="M9 21V12"/><path d="M14 8h3"/><path d="M14 13h3"/><path d="M14 18h3"/></svg>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">03</span>
+              <h3 class="service-card__title">Additions</h3>
+              <p>New bedroom, bathroom, mudroom, or expanded living space. We make sure the addition reads as part of the original home, not bolted onto it.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-stagger="3">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9"/><path d="M5 10v11h14V10"/><path d="M10 21v-6h4v6"/></svg>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">04</span>
+              <h3 class="service-card__title">Custom Builds</h3>
+              <p>Starting from scratch or working from a plan, we build the whole house — from the foundation to the trim, with the same crew the whole way through.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="services__note reveal">We also handle project management for clients with their own designer or architect. <a href="tel:4145070985" class="inline-link">Call to talk through it.</a></p>
+      </div>
+    </section>
+
+    <!-- Free design services callout -->
+    <section class="design-callout">
+      <div class="design-callout__decor" aria-hidden="true">3D</div>
+      <div class="container design-callout__grid">
+        <div class="design-callout__copy reveal">
+          <span class="eyebrow eyebrow--on-dark">GENERAL CONTRACTOR + DESIGNER IN ONE</span>
+          <h2 class="design-callout__title">We design it before we build it.</h2>
+        </div>
+        <div class="design-callout__body reveal">
+          <p>Brin is an interior designer. John is a general contractor. Every client gets a 3-dimensional layout of the space before a single wall comes down — so you can see it, change it, and live with it on screen before it's real.</p>
+          <p class="design-callout__lede">Design services are included with every project.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container">
+        <header class="section-head section-head--centered reveal">
+          <span class="eyebrow">ABOUT KOEPER CONSTRUCTION</span>
+          <h2 class="section-head__title">John and Brin started this company in their kitchen.</h2>
+        </header>
+
+        <div class="about__row reveal">
+          <div class="about__media">
+            <div class="about__image-wrap">
+              <img src="images/story-why.jpg" alt="Project in progress by Koeper Construction in Cedarburg" loading="lazy" width="900" height="600">
+            </div>
+          </div>
+          <div class="about__copy">
+            <p>John Koeper learned the trade the long way — first as a painter, then as an electrical apprentice, then running maintenance at one of the largest retirement communities in Milwaukee. At twenty-three he met Brin, an interior designer. After several years of helping friends and friends-of-friends on nights and weekends, they decided to do it full time.</p>
+            <p>Koeper Construction &amp; Remodeling, Inc. was born in 2013. The company has grown to three full-time crew, one part-time, and trusted subcontractors in HVAC, electrical, and plumbing — plus two beautiful children at home who keep John and Brin on their toes.</p>
+          </div>
+        </div>
+
+        <div class="about__row about__row--reverse reveal">
+          <div class="about__media">
+            <div class="about__image-wrap">
+              <img src="images/misc-blog-teaser.jpg" alt="A Koeper Construction project, finished" loading="lazy" width="720" height="540">
+            </div>
+          </div>
+          <div class="about__copy">
+            <h3 class="about__subtitle">Why us?</h3>
+            <p>Because we've remodeled enough homes — including our own — to know what to warn you about before the demolition starts. We tell you openly what to expect, help you make good decisions, and quote work at prices that hold.</p>
+            <p>Our staff is friendly, hard working, and trustworthy. Our craftsmanship is second to none.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA section -->
+    <section class="cta" id="cta" aria-labelledby="ctaHeading">
+      <div class="cta__bg" aria-hidden="true">
+        <img src="images/story-trust.jpg" alt="" loading="lazy">
+      </div>
+      <div class="cta__overlay" aria-hidden="true"></div>
+      <div class="container cta__inner reveal">
+        <span class="eyebrow eyebrow--on-dark">GET STARTED</span>
+        <h2 class="cta__title" id="ctaHeading">Call us for a free estimate.</h2>
+        <p class="cta__body">Want a number on the work you're thinking about? Pick up the phone — there's no form to fill out and no obligation. We'll talk through what you're imagining, what the project needs, and what it should cost.</p>
+        <a href="tel:4145070985" class="cta__phone" aria-label="Call 414-507-0985 for a free estimate">
+          <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          <span>414-507-0985</span>
+        </a>
+        <p class="cta__service-area">Serving Cedarburg · Mequon · Port Washington · South Eastern Wisconsin</p>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
+      <div class="container partners__inner reveal">
+        <span class="eyebrow">PARTNERS WE WORK WITH</span>
+        <p class="partners__body">Koeper Construction is happy to partner with the following:</p>
+        <ul class="partners__list">
+          <li class="reveal" data-stagger="0"><a class="inline-link" href="https://shareasale.com/r.cfm?b=1189074&amp;u=4052113&amp;m=80095&amp;urllink=&amp;afftrack=" target="_blank" rel="noopener noreferrer">Breo Box</a></li>
+          <li class="reveal" data-stagger="1"><a class="inline-link" href="https://shareasale.com/r.cfm?b=1975174&amp;u=4052113&amp;m=122662&amp;urllink=&amp;afftrack=" target="_blank" rel="noopener noreferrer">Heritage Steel</a></li>
+          <li class="reveal" data-stagger="2"><a class="inline-link" href="https://shareasale.com/r.cfm?b=1628596&amp;u=4052113&amp;m=101693&amp;urllink=&amp;afftrack=" target="_blank" rel="noopener noreferrer">Barista Warrior</a></li>
+          <li class="reveal" data-stagger="3"><a class="inline-link" href="https://shareasale.com/u.cfm?d=1060786&amp;m=93255&amp;u=4052113&amp;afftrack=" target="_blank" rel="noopener noreferrer">Enjoy the Wood</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <div class="site-footer__wordmark">KOEPER CONSTRUCTION &amp; REMODELING</div>
+        <p class="site-footer__tag">Family-run general contractor. Cedarburg, Wisconsin.</p>
+      </div>
+
+      <div class="site-footer__contact">
+        <span class="site-footer__label">CONTACT</span>
+        <a class="site-footer__phone" href="tel:4145070985">414-507-0985</a>
+        <p class="site-footer__hours">By appointment — call to schedule</p>
+      </div>
+
+      <div class="site-footer__area">
+        <span class="site-footer__label">SERVICE AREA</span>
+        <p>Cedarburg · Mequon · Port Washington and surrounding South Eastern Wisconsin</p>
+      </div>
+
+      <div class="site-footer__social">
+        <span class="site-footer__label">FOLLOW</span>
+        <ul class="social-list">
+          <li>
+            <a href="https://www.facebook.com/638572126180691" target="_blank" rel="noopener noreferrer" aria-label="Koeper Construction on Facebook">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.47h-1.26c-1.25 0-1.64.78-1.64 1.57V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.houzz.com/pro/koeper-construction/koeper-construction-remodeling-inc" target="_blank" rel="noopener noreferrer" aria-label="Koeper Construction on Houzz">
+              <span class="social-list__houzz">Hz</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/cedarburg_remodeler" target="_blank" rel="noopener noreferrer" aria-label="Koeper Construction on Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/koeperconstruction" target="_blank" rel="noopener noreferrer" aria-label="Koeper Construction on LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.45ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.pinterest.com/koeperconstruction.co/" target="_blank" rel="noopener noreferrer" aria-label="Koeper Construction on Pinterest">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.65 19.31c-.09-.78-.17-1.98.04-2.83.18-.77 1.17-4.92 1.17-4.92s-.3-.6-.3-1.49c0-1.39.81-2.43 1.81-2.43.85 0 1.27.64 1.27 1.41 0 .86-.55 2.14-.83 3.33-.24 1 .5 1.81 1.48 1.81 1.78 0 3.15-1.87 3.15-4.57 0-2.39-1.72-4.07-4.17-4.07-2.84 0-4.51 2.13-4.51 4.33 0 .86.33 1.78.74 2.28.08.1.09.18.07.28-.08.32-.26 1-.29 1.14-.05.2-.15.24-.36.14-1.32-.61-2.15-2.55-2.15-4.1 0-3.34 2.43-6.41 7-6.41 3.67 0 6.52 2.62 6.52 6.12 0 3.65-2.3 6.59-5.5 6.59-1.07 0-2.08-.56-2.43-1.22 0 0-.53 2.03-.66 2.53-.24.93-.89 2.1-1.32 2.81A10 10 0 1 0 12 2Z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>© <span id="footerYear">2026</span> Koeper Construction &amp; Remodeling, Inc. — All Rights Reserved.</p>
+      <a href="#top" class="back-to-top inline-link">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile call bar -->
+  <a href="tel:4145070985" class="mobile-call-bar" aria-label="Call 414-507-0985">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+    <span>Call 414-507-0985</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
