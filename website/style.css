@@ -474,6 +474,7 @@ body.gated .mobile-call-bar { visibility: hidden; }
   line-height: 1.05;
   letter-spacing: -0.02em;
   color: var(--ink);
+  text-wrap: balance;
 }
 .hero__subhead {
   margin: 0 0 32px;
